@@ -1,7 +1,7 @@
 COB Cougar Optic Board - Requirements
-Display location of robot on field (replica on screen)
-Display Arm rotation (degrees)
-Display Wrist rotation (degrees)
-Display Vacuum motor On or Off
-Display vacuum Hatch Cargo (servo-position 0-180)
-Display vacuum diverter RELEASE or SUCTION
+1. Display location of robot on field (replica on screen)
+1. Display Arm rotation (degrees)
+1. Display Wrist rotation (degrees)
+1. Display Vacuum motor On or Off
+1. Display vacuum Hatch Cargo (servo-position 0-180)
+1. Display vacuum diverter RELEASE or SUCTION
