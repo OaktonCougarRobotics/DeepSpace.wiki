@@ -6,4 +6,4 @@
 ## Video Processing
 1. ### Identify Target verticies
 1. ### Identify proximity to target
-1. Communicate destination-coordinates to Roborio
+1. ### Communicate destination-coordinates to Roborio
