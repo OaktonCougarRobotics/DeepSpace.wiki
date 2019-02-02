@@ -1,4 +1,4 @@
-# ****Vision Requirements
+# Vision Requirements
 ## Read Field tape
 ### Floor Tape 18"
 ### Hatch Tape
