@@ -8,3 +8,4 @@ Requirements
 * Link commands to buttons
 * Create Arm and Wrist subsystems
 * Set-Up Potentiometer
+* Field oriented vs robot oriented driver
