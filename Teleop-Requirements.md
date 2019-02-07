@@ -1,2 +1,10 @@
 Requirements
 
+* Successfully transport cargo and hatches
+* Move with a mecanum drive
+* Pick up cargo and hatches from ground
+* Design and implement a PID Subsystem
+* Climb to the third platform
+* Link commands to buttons
+* Create Arm and Wrist subsystems
+* Set-Up Potentiometer
