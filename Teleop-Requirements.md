@@ -8,6 +8,6 @@
 1. ## * Set-Up Potentiometer
 1. ## * Field oriented vs robot oriented driver
 1. ##  Design and implement a PID Subsystem
-### 1. PID for Drive train * manual * vision controlled
-### 1. PID for Arm control
-### 1. PID for Wrist control
+* ### 1. PID for Drive train * manual * vision controlled
+* ### 1. PID for Arm control
+* ### 1. PID for Wrist control
