@@ -1,11 +1,16 @@
 ## COB Cougar Optic Board - Requirements
-* Display location of robot on field (replica on screen):
-  - figure out how to get the position. Maybe encoders
+
+* Show direction robot is heading
 * Display Arm rotation (degrees)
 * Display Wrist rotation (degrees)
+
+* Show direction robot is heading
+
+* Display location of robot on field (replica on screen):
+  - figure out how to get the position. 
+Construct 2 encoders push to table (Ronnie) build help?
 * Display Vacuum motor On or Off
 * Display vacuum Hatch / Cargo
-* Show direction robot is heading
 * get vision addresses from vision team
 
 
