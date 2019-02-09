@@ -1,33 +1,21 @@
 ## COB Cougar Optic Board - Requirements
 
-* Show direction robot is heading
-* Display Arm rotation (degrees)
-* Display Wrist rotation (degrees)
+* Show direction robot is heading: set up on c++ with navx
+* Display location of robot on field (replica on screen): figure out how to get the position. Encoders
+* Display the wrist and it's data: A smaller picture next to the arm. On the arm canvas?
+    - Display Vacuum motor On or Off
+    - Display vacuum Hatch / Cargo
+* Make every element fit together nicely: will be done only when the majority of big elements are completed 
 
-* Show direction robot is heading
+#### Bugs that need to be fixed
+* Crashes on connect when using a local network - try and find the initial connection attempt?
 
-* Display location of robot on field (replica on screen):
-  - figure out how to get the position. 
-Construct 2 encoders push to table (Ronnie) build help?
-* Display Vacuum motor On or Off
-* Display vacuum Hatch / Cargo
+#### Completed tasks
+* Display Arm and Wrist position
 * get vision addresses from vision team
-
-
-#### Ideas
-* drawing vision on the cob: getting x/y/rotation values of each target. attempt 2d maybe 3d
-  * change color of lines when in auto align mode.
-* Print out dial and such
-
-#### Estimated schedule
-* Making timer the correct size. ET: 1H
-* Completing Arm: 1D
-* Finishing wrist drawing: 1D
-* Talking with vision people about data: <15M
-* Parsing and rendering vision input: Depends
-* Displaying current mode (sandstorm/auto/enabled/disabled)
-* Rendering the field with robot position
-  * Requirement: X and Y position from robot.
-
+* draw vision on the cob
+* Display time left
+* Display color
+* Add fancy connection page
  
 
