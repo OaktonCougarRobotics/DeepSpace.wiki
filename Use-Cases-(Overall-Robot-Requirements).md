@@ -8,4 +8,3 @@
 * be able to align with scoring areas using the vision targets
 * be able to pick up cargo and hatches from the ground and from designated pickup areas
 * be able to use manual override to control the arm and wrist if autonomous/vision or alignment fail
-* 
