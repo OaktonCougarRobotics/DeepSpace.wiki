@@ -1,7 +1,8 @@
 ## COB Cougar Optic Board - Requirements
 * Added real vision input
   - requires: 
-* Added optimal contour positioning on view 
+* Added optimal contour positioning on view
+* memozize sine/cosine
 
 #### Bugs that need to be fixed
 * Throws lots of connect errors when using a local network - try and find the initial connection attempt?
