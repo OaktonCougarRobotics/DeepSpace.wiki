@@ -2,13 +2,14 @@
 * Added real vision input
   - requires: 
 * Added optimal contour positioning on view
-* memozize sine/cosine
 
 #### Bugs that need to be fixed
 * Throws lots of connect errors when using a local network - try and find the initial connection attempt?
 * Robot rotation isn't very accurate
 
 #### Completed tasks
+* memozize sine/cosine (https://www.npmjs.com/package/memoizee) and integrate into existing code
+* make the view salable to make size changes 25x faster
 * Make every element fit together nicely
 * Display the wrist and it's data: A smaller picture next to the arm. On the arm canvas?
     - Display Vacuum motor On or Off
