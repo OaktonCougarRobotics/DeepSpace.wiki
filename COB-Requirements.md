@@ -1,13 +1,14 @@
 ## COB Cougar Optic Board - Requirements
 * Added real vision input
-  - requires: 
+  - requires new camera to be set up and working
 * Added optimal contour positioning on view
 
 #### Bugs that need to be fixed
 * Throws lots of connect errors when using a local network - try and find the initial connection attempt?
-* Robot rotation isn't very accurate
+* Robot rotation isn't accurate
 
 #### Completed tasks
+* Added COB.bat which opens the cob
 * memozize sine/cosine (https://www.npmjs.com/package/memoizee) and integrate into existing code
 * make the view salable to make size changes 25x faster
 * Make every element fit together nicely
