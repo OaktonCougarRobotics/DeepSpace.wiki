@@ -1,3 +1,10 @@
+Assumptions:  
+
+Arm, eletronics panel (including vaccuum) will be out of bag
+
+Fork will be in bag
+
+
 **By Saturday**
 
 [ ] RPM Motor Control - Ronnie
@@ -38,6 +45,6 @@
 [ ] Y vision processing to know distance from target
 
 
-** Priority 4**
+**Priority 4**
 
 [ ] LED on robot and or driver station
