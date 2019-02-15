@@ -14,8 +14,8 @@ Positive  Use Cases
 * be able to use front fork to stabilize cargo before pickup
 
 Negative Use Cases
-be able to stop a climb and restart the climb
-other????
+* be able to stop a climb and restart the climb
+* other????
 
 Questions....
 Are we providing the ability to place cargo and hatch panels both by set point and free driver movement?  If so, those should be seperate use cases.
