@@ -14,9 +14,9 @@ Fork will be in bag
 
 **Priority 1**
 
-[ ] Set robot to cargo mode vs. hatch mode.  This will influence the position of the suction cups and the heights of the arm
+[ ] Set robot to cargo mode vs. hatch mode.  This will influence the position of the suction cups and the heights of the arm - TeleOp team
 
-[ ] enable/disable suction
+[ ] enable/disable suction - TeleOp team
 
 [ ] determine and program arm control setpoints (shoulder and wrist) - Zach and Justin
 
@@ -33,7 +33,7 @@ Fork will be in bag
 
 [ ] detect change in suction pressure and give feedback to driver? robot? (to know that we have an object attached)
 
-[ ] detect change in arm pressure and give feedback to driver? robot? (to know when panel is solid on velcro)
+[ ] detect change in arm force and give feedback to driver? robot? (to know when panel is solid on velcro)
 
 [ ] peg leg push up
 
