@@ -2,10 +2,20 @@
 * Added real vision input
   - requires new camera to be set up and working
 * Added optimal contour positioning on view
+* Overlay actual camera feed, contours, and projected renderings 
+
+#### Extras
+* Re-calibrate the navx when the robot visual is clicked
+
 
 #### Bugs that need to be fixed
 * Throws lots of connect errors when using a local network - try and find the initial connection attempt?
+   - Not an urgent problem, as
+       - a: It doesn't impact normal use with the robot
+       - b: It doesn't impact normal operation with a localhost server
+    - Also, it appears to be an `undefined` exception, which is generally very hard to fix inside of a library
 * Robot rotation isn't accurate
+   - problem with navx, look into it during testing
 
 #### Completed tasks
 * Added COB.bat which opens the cob
