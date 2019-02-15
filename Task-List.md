@@ -24,6 +24,8 @@ Fork will be in bag
 
 [ ] live feed on COB - Carson 
 
+[ ] working fork lift (ground, 45-ish angle, 90 angle, stowed away????)
+
 [ ] approved button board layout
 
 
@@ -32,8 +34,6 @@ Fork will be in bag
 [ ] detect change in suction pressure and give feedback to driver? robot? (to know that we have an object attached)
 
 [ ] detect change in arm pressure and give feedback to driver? robot? (to know when panel is solid on velcro)
-
-[ ] working fork lift (ground, 45-ish angle, 90 angle, stowed away????)
 
 [ ] peg leg push up
 
