@@ -28,6 +28,8 @@ Fork will be in bag
 
 [ ] approved button board layout
 
+[ ] ability to revert to power/volatage based driving (instead of velocity) in the event than an encoder breaks.
+
 
 **Priority 2**
 
