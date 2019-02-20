@@ -1,3 +1,5 @@
+Note: network table data can be found [here](https://github.com/CougarProgramming623/COB-2019/blob/carson/Paths.md)
+
 ## COB Cougar Optic Board - Requirements
 * Added real vision input
   - requires new camera to be set up and working
