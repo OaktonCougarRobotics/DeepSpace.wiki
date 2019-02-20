@@ -3,7 +3,6 @@ Note: network table data can be found [here](https://github.com/CougarProgrammin
 ## COB Cougar Optic Board - Requirements
 * Added real vision input
   - requires new camera to be set up and working
-* Added optimal contour positioning on view
 * Overlay actual camera feed, contours, and projected renderings 
 
 #### Extras
@@ -16,10 +15,11 @@ Note: network table data can be found [here](https://github.com/CougarProgrammin
        - a: It doesn't impact normal use with the robot
        - b: It doesn't impact normal operation with a localhost server
     - Also, it appears to be an `undefined` exception, which is generally very hard to fix inside of a library
-* Robot rotation isn't accurate
-   - problem with navx, look into it during testing
+
 
 #### Completed tasks
+* Bug: Robot rotation isn't accurate
+* Added optimal contour positioning on view
 * Added COB.bat which opens the cob
 * memozize sine/cosine (https://www.npmjs.com/package/memoizee) and integrate into existing code
 * make the view salable to make size changes 25x faster
