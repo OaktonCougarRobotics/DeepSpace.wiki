@@ -20,13 +20,11 @@ Fork will be in bag
 
 [ ] determine and program arm control setpoints (shoulder and wrist) - Zach and Justin
 
-[ ] set talon limits  (shoulder, wrist, climb, fork??) - Zach and Justin
+[x] set talon limits  (shoulder, wrist, climb, fork??) - Zach and Justin
 
 [ ] live feed on COB - Carson 
 
 [ ] working fork lift (ground, 45-ish angle, 90 angle, stowed away????)
-
-[ ] approved button board layout
 
 [ ] ability to revert to power/volatage based driving (instead of velocity) in the event than an encoder breaks.
 
@@ -43,6 +41,8 @@ Fork will be in bag
 
 
 **Priority 3**
+
+[ ] approved button board layout
 
 [ ] Y vision processing to know distance from target
 
