@@ -10,7 +10,6 @@ Positive  Use Cases
 * be able to climb to level 3 in endgame
 * be able to align autonomously with scoring areas using the vision targets
 * be able to pick up cargo and hatches from the ground and from designated pickup areas
-* be able to use manual override to control the arm and wrist if autonomous/vision or alignment fail
 * be able to use front fork to stabilize cargo before pickup
 * be able to communicate with the driver through the cob when a game piece has been grabbed by the suction cups
 * be able to communicate with the driver through the cob when a hatch is hooked onto its targeted location
