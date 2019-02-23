@@ -1,15 +1,13 @@
-Note: network table data can be found [here](https://github.com/CougarProgramming623/COB-2019/blob/carson/Paths.md)
+More data can be found [here](https://github.com/CougarProgramming623/COB-2019/blob/carson/Paths.md)
 
 ## COB Cougar Optic Board - Requirements
-* Added real vision input
-  - requires new camera to be set up and working
-* Overlay actual camera feed, contours, and projected renderings 
+* Integrate VLC into cob.
 
 #### Extras
-* Re-calibrate the navx when the robot visual is clicked
 
 
 #### Bugs that need to be fixed
+
 * Throws lots of connect errors when using a local network - try and find the initial connection attempt?
    - Not an urgent problem, as
        - a: It doesn't impact normal use with the robot
@@ -18,6 +16,9 @@ Note: network table data can be found [here](https://github.com/CougarProgrammin
 
 
 #### Completed tasks
+* Set up vlc
+* ~~Added real vision input~~
+* ~~Re-calibrate the navx when the robot visual is clicked~~
 * Bug: Robot rotation isn't accurate
 * Added optimal contour positioning on view
 * Added COB.bat which opens the cob
