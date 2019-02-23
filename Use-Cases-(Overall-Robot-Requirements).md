@@ -11,7 +11,7 @@ Positive  Use Cases
 * be able to align autonomously with scoring areas using the vision targets
 * be able to pick up cargo and hatches from the ground and from designated pickup areas
 * be able to use front fork to stabilize cargo before pickup
-* be able to communicate with the driver through the cob when a game piece has been grabbed by the suction cups
+* be able to communicate with the driver through the cob when a game piece has been grabbed by the suction cups (analog sensor on vacuum talon)
 * be able to communicate with the driver through the cob when a hatch is hooked onto its targeted location
 
 Negative Use Cases
