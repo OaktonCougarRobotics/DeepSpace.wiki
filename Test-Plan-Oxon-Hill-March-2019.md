@@ -18,6 +18,7 @@ vi.	Arduino – powered and plugged into the roborio
 vii.	Handles on robot to help move easily by hand
 viii.	ButtonBoard Plugged into Driver’s Station
 ix.	JoyStick plugged in
+x        Vacuum
 b.	Software
 i.	BeagleBone On
 ii.	Roborio on
@@ -54,3 +55,5 @@ f.	Deposit on Rocket High
 a.	Push and hold UP button
 b.	Drive forward
 c.	When robot is over platform push DOWN button for X seconds
+
+Vacuum test
