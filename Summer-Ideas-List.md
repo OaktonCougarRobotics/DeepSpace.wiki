@@ -17,15 +17,15 @@
 * Build way to measure our latency
 * Vision: solve PNP on beagle bone (coordinate mapping of screen to real life)
 
-#Tele-Op
+# Tele-Op
 * Tele - op should use sensors
 * Robot movement code register listener to network tables - double buffered
 
-#COB
+# COB
 * COB - Use HTML and CSS
 * COB - build an example of ideal way to implement a component
 * COB - embed live video
 
-#Other
+# Other
 * Button board breakout board
 * Get FIRST lanyards
