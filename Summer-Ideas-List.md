@@ -1,11 +1,11 @@
 # Code Structure
-Consider Non-static members for subsystems
-Consider type of raw pointers.
-Consider setpoint class (e.g. arm vs wrist ownership)
-Way to differentiate between practice robot and real robot. For example using RoboRio MAC address
-Develop method for dynamic command group updates
-Consider making each subsystems responsible for monitoring own buttons in periodic
-Clean up talon mappings and other constants (make consistent)
+* Consider Non-static members for subsystems
+* Consider type of raw pointers.
+* Consider setpoint class (e.g. arm vs wrist ownership)
+* Way to differentiate between practice robot and real robot. For example using RoboRio MAC address
+* Develop method for dynamic command group updates
+* Consider making each subsystems responsible for monitoring own buttons in periodic
+* Clean up talon mappings and other constants (make consistent)
 
 # Vision
 Pull bitmap out of camera direct from process pipeline instead of thru ffmpg
