@@ -8,24 +8,24 @@
 * Clean up talon mappings and other constants (make consistent)
 
 # Vision
-Pull bitmap out of camera direct from process pipeline instead of thru ffmpg
-Consider using UDP instead of network tables for vision
-Could integrate NT Receiver into Process Pipeline
-Odroid instead of beaglebone
-OpenCV take advantage using SIMD
-Change in location
-Build way to measure our latency
-Vision: solve PNP on beagle bone (coordinate mapping of screen to real life)
+* Pull bitmap out of camera direct from process pipeline instead of thru ffmpg
+* Consider using UDP instead of network tables for vision
+* Could integrate NT Receiver into Process Pipeline
+* Odroid instead of beaglebone
+* OpenCV take advantage using SIMD
+* Change in location
+* Build way to measure our latency
+* Vision: solve PNP on beagle bone (coordinate mapping of screen to real life)
 
 #Tele-Op
-Tele - op should use sensors
-Robot movement code register listener to network tables - double buffered
+* Tele - op should use sensors
+* Robot movement code register listener to network tables - double buffered
 
 #COB
-COB - Use HTML and CSS
-COB - build an example of ideal way to implement a component
-COB - embed live video
+* COB - Use HTML and CSS
+* COB - build an example of ideal way to implement a component
+* COB - embed live video
 
 #Other
-Button board breakout board
-Get FIRST lanyards
+* Button board breakout board
+* Get FIRST lanyards
