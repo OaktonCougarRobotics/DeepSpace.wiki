@@ -34,3 +34,5 @@
 # Documents
 * Hardware Diagram:  https://drive.google.com/file/d/1MCdcEcX7LR5ZG1CdmsJXWbWQHkj71Roa/view 
 * Robot Code Diagram: https://drive.google.com/file/d/18PJJ0qBO6yG8Z8TgF0x0ZvfLxiPk9CUD/view
+* Ligerbots Vision Whitepaper: https://ligerbots.org/docs/whitepapers/LigerBots_Vision_Whitepaper.pdf
+* Ligerbots Cameray Latency Whitepaper: https://ligerbots.org/docs/whitepapers/LigerBots_Camera_Latency_Whitepaper.pdf
