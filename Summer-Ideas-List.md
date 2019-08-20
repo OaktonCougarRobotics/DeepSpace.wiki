@@ -9,7 +9,7 @@
 
 # Vision
 * Pull bitmap out of camera direct from process pipeline instead of thru ffmpg
-* Consider using UDP instead of network tables for vision
+* Consider using UDP instead of network tables for vision (carson)
 * Could integrate NT Receiver into Process Pipeline
 * Odroid instead of beaglebone
 * OpenCV take advantage using SIMD
