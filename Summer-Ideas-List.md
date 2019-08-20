@@ -6,6 +6,7 @@
 * Develop method for dynamic command group updates
 * Consider making each subsystems responsible for monitoring own buttons in periodic
 * Clean up talon mappings and other constants (make consistent)
+* FRC Plugin Directory in settings.gradle should not be in anyones home directory
 
 # Vision
 * Pull bitmap out of camera direct from process pipeline instead of thru ffmpg
@@ -29,3 +30,7 @@
 # Other
 * Button board breakout board
 * Get FIRST lanyards
+
+# Documents
+* Hardware Diagram:  https://drive.google.com/file/d/1MCdcEcX7LR5ZG1CdmsJXWbWQHkj71Roa/view 
+* Robot Diagram: https://drive.google.com/file/d/18PJJ0qBO6yG8Z8TgF0x0ZvfLxiPk9CUD/view
