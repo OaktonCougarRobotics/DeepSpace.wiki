@@ -33,4 +33,4 @@
 
 # Documents
 * Hardware Diagram:  https://drive.google.com/file/d/1MCdcEcX7LR5ZG1CdmsJXWbWQHkj71Roa/view 
-* Robot Diagram: https://drive.google.com/file/d/18PJJ0qBO6yG8Z8TgF0x0ZvfLxiPk9CUD/view
+* Robot Code Diagram: https://drive.google.com/file/d/18PJJ0qBO6yG8Z8TgF0x0ZvfLxiPk9CUD/view
