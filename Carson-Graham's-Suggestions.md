@@ -9,6 +9,6 @@
 * Organize Wiki
 * Setup Gitup SSH keys on people's laptops
 * Use "Projects" Page
-
+* Add Project Board
 
 
