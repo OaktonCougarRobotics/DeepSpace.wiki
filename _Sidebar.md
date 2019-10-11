@@ -1,1 +1,2 @@
 [Rules](Rules)
+[Home](Home)
