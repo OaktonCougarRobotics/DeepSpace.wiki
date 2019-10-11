@@ -7,7 +7,7 @@
 ## Github Rules
 1. Use project board for outstanding tasks. If a new assignment comes up, add it to the project board under the correct category. All assignments, along with a timeline and priority, should appear on the board.
 2. Use issues page in order to track progress. All problems currently being worked on should have their own thread.
-3. Releases and tags should be used effectively. At the end of each meeting, what was worked on should be tagged with the **Date**. All working completed builds should have their own release (Deployable to Robot/ Test-Team), as well as any builds after substantial progress has been made.
+3. Releases and tags should be used effectively. All working completed builds should have their own release (Deployable to Robot/ Test-Team), as well as any builds after substantial progress has been made.
 4. Request code merge to the _correct branch_
 5. When merging, gain the approval of at least one other software member before doing so. The code will then be sent to the lead for review automatically.
 6. When pulling code, pull from tagged or released versions, as to not be working with a version behind the rest of the team. 
