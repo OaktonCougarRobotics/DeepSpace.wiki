@@ -13,7 +13,7 @@
 * Consider using UDP instead of network tables for vision (carson)
 * Could integrate NT Receiver into Process Pipeline
 * Odroid instead of beaglebone
-* OpenCV take advantage using SIMD
+* ~~OpenCV take advantage using SIMD~~ done
 * Change in location
 * Build way to measure our latency
 * Vision: solve PNP on beagle bone (coordinate mapping of screen to real life)
